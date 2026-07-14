@@ -1,0 +1,44 @@
+# --- Python & Virtual Environments ---
+backend/venv/
+venv/
+.venv/
+env/
+ENV/
+*.py[cod]
+*$py.class
+__pycache__/
+.pytest_cache/
+
+# --- SQLite Databases & Instance Folders ---
+*.sqlite3
+*.db
+backend/instance/*
+!backend/instance/.gitkeep
+
+# --- Celery / Flask Generated Assets ---
+backend/static/exports/*
+backend/static/reports/*
+!backend/static/exports/.gitkeep
+!backend/static/reports/.gitkeep
+
+# --- Node / Frontend ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+*.local
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# --- OS Artifacts ---
+.DS_Store
+Thumbs.db

@@ -1,8 +1,13 @@
 from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy import Enum
 from sqlalchemy.orm import relationship
+from datetime import datetime, timezone, timedelta
 
 db = SQLAlchemy()
+
+def get_ist_time():
+    # IST is UTC+5:30
+    return datetime.now(timezone(timedelta(hours=5, minutes=30))).replace(tzinfo=None)
 
 class User(db.Model):
     __tablename__ = 'user'
@@ -13,6 +18,10 @@ class User(db.Model):
     password = db.Column(db.String(200), nullable=False)
     assigned_treks = relationship('Trek', backref='staff', lazy=True)
     phone_number = db.Column(db.String(20), nullable=True)
+    is_active = db.Column(db.Boolean, default=True)
+
+    def __init__(self, **kwargs):
+        super(User, self).__init__(**kwargs)
 
 difficulty_options = ('Easy', 'Moderate', 'Hard', 'Very Hard')
 
@@ -32,12 +41,13 @@ class Trek(db.Model):
     bookings = relationship('Booking', backref='trek', lazy=True, cascade="all, delete-orphan")
 
 
-booking_status_options = ('Pending', 'Confirmed', 'Cancelled')
+booking_status_options = ('Booked', 'Cancelled', 'Completed')
 
 class Booking(db.Model):
     __tablename__ = 'booking'
     booking_id = db.Column(db.Integer, primary_key=True)
     user_id = db.Column(db.Integer, db.ForeignKey('user.user_id'), nullable=False)
     trek_id = db.Column(db.Integer, db.ForeignKey('trek.trek_id'), nullable=False)
-    booking_status = db.Column(Enum(*booking_status_options), nullable=False, default='Pending')
-    booking_date = db.Column(db.DateTime, nullable=False, default=db.func.current_timestamp())
+    booking_status = db.Column(Enum(*booking_status_options), nullable=False, default='Booked')
+    booking_date = db.Column(db.DateTime, nullable=False, default=get_ist_time)
+    user = relationship('User', backref='bookings', lazy=True)

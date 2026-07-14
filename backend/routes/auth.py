@@ -22,6 +22,7 @@ def register():
     existing_email = User.query.filter_by(email = email).first()
     if existing_email:
         return jsonify({"message" : "Email already exists"}), 409
+    phone_number = data.get('phone_number')
     
     hashed_password = generate_password_hash(password)
 
@@ -29,6 +30,7 @@ def register():
         username = username,
         password = hashed_password,
         email = email,
+        phone_number = phone_number,
         role ='user',
     )
 
@@ -51,6 +53,9 @@ def login():
     user = User.query.filter_by(username=username).first()
     
     if user and check_password_hash(user.password, password):
+        if not user.is_active:
+            return jsonify({"message": "Your account has been deactivated/blacklisted"}), 403
+            
         access_token = create_access_token(
             identity=str(user.user_id), 
             additional_claims={"role": user.role}
