@@ -91,8 +91,8 @@ flowchart LR
     end
 
     subgraph Storage["Data & Cache Layer"]
-        SQLite[("SQLite (trekking.sqlite3)")]
-        Redis[("Redis Cache & Broker (Port 6379)")]
+        SQLite[("SQLite - trekking.sqlite3")]
+        Redis[("Redis Cache & Broker - Port 6379")]
     end
 
     subgraph Async["Celery Async Engine (Asia/Kolkata)"]
@@ -102,16 +102,16 @@ flowchart LR
         Files["Static CSV Exports & HTML Reports"]
     end
 
-    UI <-->|"REST JSON + Bearer JWT"| Flask
+    UI <-->|REST JSON + Bearer JWT| Flask
     ORM <--> SQLite
-    Flask <-->|"Cache open_treks (60s TTL)"| Redis
-    Flask -->|"Enqueue Async Tasks"| Redis
-    Beat -->|"Crontab Schedules"| Redis
+    Flask <-->|Cache open_treks - 60s TTL| Redis
+    Flask -->|Enqueue Async Tasks| Redis
+    Beat -->|Crontab Schedules| Redis
     Redis --> Worker
     Worker --> ORM
     Worker --> SMTP
     Worker --> Files
-    Files -.->|"/api/static/*"| UI
+    Files -.->|/api/static/*| UI
 
     style UI fill:#064e3b,stroke:#10b981,color:#ffffff
     style Router fill:#065f46,stroke:#34d399,color:#ffffff
