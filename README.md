@@ -3,10 +3,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:f59e0b&height=210&section=header&text=Trekking%20Management%20V2&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Expedition%20Platform%20%7C%20Vue%203%20%2B%20Flask%20%2B%20Redis%20%2B%20Celery&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Trekking Management Application V2 Banner" />
 
 <p>
-  <img src="https://img.shields.io/badge/Visibility-Private_Repository-064e3b?style=for-the-badge&logo=github&logoColor=white" alt="Private Repository" />
-  <img src="https://img.shields.io/badge/Status-Production_Ready-059669?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Status Active" />
-  <img src="https://img.shields.io/badge/Architecture-SPA_%2B_REST_%2B_Async_Workers-d97706?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Architecture" />
-  <img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge&logo=openaccess&logoColor=white" alt="MIT License" />
+  <img src="https://img.shields.io/github/stars/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=f59e0b&labelColor=064e3b" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=059669&labelColor=064e3b" alt="Forks" />
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=10b981&labelColor=064e3b" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=d97706&labelColor=064e3b" alt="Last Commit" />
 </p>
 
 <p>
