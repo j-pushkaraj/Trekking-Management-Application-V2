@@ -1,24 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Trekking%20Management%20V2&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Full-Stack%20Expedition%20Platform%20%7C%20Vue%203%20%2B%20Flask%20%2B%20Redis%20%2B%20Celery&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Trekking Management Application V2 Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:f59e0b&height=210&section=header&text=Trekking%20Management%20V2&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Expedition%20Platform%20%7C%20Vue%203%20%2B%20Flask%20%2B%20Redis%20%2B%20Celery&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Trekking Management Application V2 Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=760&height=34&lines=Vue+3+SPA+and+Flask+JWT+API+for+Expedition+Operations;Redis+60s+Catalog+Caching+with+Write-Through+Invalidation;Celery+Async+CSV+Exports+and+Scheduled+Executive+Digests" alt="Animated Highlights" />
+  </p>
+
 
 <p>
-  <img src="https://img.shields.io/github/stars/j-pushkaraj/Trekking-Management-Application-V2?style=flat-square&labelColor=090A0F&color=1E293B" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/j-pushkaraj/Trekking-Management-Application-V2?style=flat-square&labelColor=090A0F&color=1E293B" alt="Forks" />
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Trekking-Management-Application-V2?style=flat-square&labelColor=090A0F&color=1E293B" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Trekking-Management-Application-V2?style=flat-square&labelColor=090A0F&color=1E293B" alt="Last Commit" />
+  <img src="https://img.shields.io/github/stars/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=f59e0b&labelColor=064e3b" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=059669&labelColor=064e3b" alt="Forks" />
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=10b981&labelColor=064e3b" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Trekking-Management-Application-V2?style=for-the-badge&color=d97706&labelColor=064e3b" alt="Last Commit" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.8+-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-3.1-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
-  <img src="https://img.shields.io/badge/Vue.js-3.5-1E293B?logo=vuedotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Vue 3" />
-  <img src="https://img.shields.io/badge/Vite-8.0-1E293B?logo=vite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Vite" />
-  <img src="https://img.shields.io/badge/Redis-8.0-1E293B?logo=redis&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Redis" />
-  <img src="https://img.shields.io/badge/Celery-5.6-1E293B?logo=celery&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Celery" />
-  <img src="https://img.shields.io/badge/Bootstrap-5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Chart.js-4.5-1E293B?logo=chartdotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Chart.js" />
-  <img src="https://img.shields.io/badge/SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-3.1-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Vue.js-3.5-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+  <img src="https://img.shields.io/badge/Vite-8.0-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Redis-8.0-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Celery-5.6-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Chart.js-4.5-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
 <p>
@@ -34,11 +38,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Overview
+## 🌟 Overview
 
 **Trekking Management Application (V2)** is a full-stack, role-based expedition planning, booking, and operations platform engineered with a decoupled **Vue 3 SPA** frontend and a **Flask RESTful API** backend backed by **SQLite**, **Redis**, and **Celery**.
 
@@ -50,11 +54,11 @@ Designed to orchestrate end-to-end trekking workflows across three distinct port
 - **📊 Real-Time Executive Analytics**: **Chart.js** visualizations tracking top booked expeditions and active participant engagement directly inside the Admin console.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Role-Based Features Showcase
+## 🎯 Role-Based Features Showcase
 
 | Role | Core Capabilities | Operational Highlights |
 |---|---|---|
@@ -62,7 +66,7 @@ Designed to orchestrate end-to-end trekking workflows across three distinct port
 | **🧭 Trek Staff** | • Dedicated dashboard of assigned expeditions<br>• Live participant roster with contact & booking status details<br>• Real-time slot capacity adjustments | • Manage trek lifecycle states (`Pending`, `Approved`, `Open`, `Closed`, `Started`, `Completed`)<br>• Marking a trek `Completed` automatically transitions all `Booked` participants to `Completed` |
 | **🎒 Trekker / User** | • Multi-criteria catalog filtering (`search`, `difficulty`, `location`, `duration`)<br>• Instant booking with overbooking & duplicate-booking protection<br>• Booking ledger with one-click cancellation & slot reclamation | • Async **CSV Booking Export** via Celery with live frontend task polling & download link<br>• Self-service profile & password updates |
 
-### Asynchronous Jobs & Caching Matrix
+### ⚡ Asynchronous Jobs & Caching Matrix
 
 | Workflow | Engine | Schedule / Trigger | Behavior |
 |---|---|---|---|
@@ -72,11 +76,11 @@ Designed to orchestrate end-to-end trekking workflows across three distinct port
 | **Monthly Activity Digest** | Celery Beat + SMTP | 1st of Month @ `00:00 IST` (or Admin Trigger) | Compiles total treks, completed participations, and top 3 popular treks into a styled HTML report saved & emailed to Admin. |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## System Architecture
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart LR
@@ -119,44 +123,44 @@ flowchart LR
     Worker --> Files
     Files -.->|/api/static/*| UI
 
-    style UI fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Router fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Charts fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style Flask fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style JWT fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style ORM fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style SQLite fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Redis fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style Beat fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Worker fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style SMTP fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Files fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style UI fill:#064e3b,stroke:#10b981,color:#ffffff
+    style Router fill:#065f46,stroke:#34d399,color:#ffffff
+    style Charts fill:#047857,stroke:#6ee7b7,color:#ffffff
+    style Flask fill:#0f172a,stroke:#059669,color:#ffffff
+    style JWT fill:#1e293b,stroke:#34d399,color:#ffffff
+    style ORM fill:#1e293b,stroke:#34d399,color:#ffffff
+    style SQLite fill:#0c4a6e,stroke:#38bdf8,color:#ffffff
+    style Redis fill:#7f1d1d,stroke:#f87171,color:#ffffff
+    style Beat fill:#78350f,stroke:#fbbf24,color:#ffffff
+    style Worker fill:#92400e,stroke:#f59e0b,color:#ffffff
+    style SMTP fill:#b45309,stroke:#fcd34d,color:#ffffff
+    style Files fill:#065f46,stroke:#a7f3d0,color:#ffffff
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## 💻 Tech Stack
 
 | Layer | Technology | Purpose |
 |---|---|---|
-| **Frontend Framework** | ![Vue 3](https://img.shields.io/badge/Vue.js-3.5-1E293B?logo=vuedotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Vite](https://img.shields.io/badge/Vite-8.0-1E293B?logo=vite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Reactive Single-Page Application with fast HMR bundling |
-| **Routing & UI** | ![Vue Router](https://img.shields.io/badge/Vue_Router-4.6-1E293B?logo=vuedotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Role-guarded client routes and responsive component layout |
-| **Data Visualization** | ![Chart.js](https://img.shields.io/badge/Chart.js-4.5-1E293B?logo=chartdotjs&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Interactive Admin dashboard charts for trek popularity & participation |
-| **Backend API** | ![Flask](https://img.shields.io/badge/Flask-3.1-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Flask-CORS](https://img.shields.io/badge/Flask--CORS-6.0-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Modular Blueprint REST API (`auth`, `admin`, `staff`, `user`, `jobs`) |
-| **Authentication** | ![JWT](https://img.shields.io/badge/Flask--JWT--Extended-4.7-1E293B?logo=jsonwebtokens&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Stateless Bearer JWTs with role claims and Werkzeug password hashing |
-| **Database & ORM** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![SQLite](https://img.shields.io/badge/SQLite-3-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Relational schema (`User`, `Trek`, `Booking`) with cascading deletes |
-| **Caching & Queue** | ![Redis](https://img.shields.io/badge/Redis-8.0-1E293B?logo=redis&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Celery](https://img.shields.io/badge/Celery-5.6-1E293B?logo=celery&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | 60s catalog caching, message broker, async workers, and Beat cron scheduler |
-| **Email Delivery** | ![SMTP](https://img.shields.io/badge/Python_smtplib-TLS-1E293B?logo=gmail&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Automated plain-text reminders and styled HTML monthly digests |
+| **Frontend Framework** | ![Vue 3](https://img.shields.io/badge/Vue.js-3.5-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-8.0-646CFF?style=flat-square&logo=vite&logoColor=white) | Reactive Single-Page Application with fast HMR bundling |
+| **Routing & UI** | ![Vue Router](https://img.shields.io/badge/Vue_Router-4.6-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white) | Role-guarded client routes and responsive component layout |
+| **Data Visualization** | ![Chart.js](https://img.shields.io/badge/Chart.js-4.5-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) | Interactive Admin dashboard charts for trek popularity & participation |
+| **Backend API** | ![Flask](https://img.shields.io/badge/Flask-3.1-000000?style=flat-square&logo=flask&logoColor=white) ![Flask-CORS](https://img.shields.io/badge/Flask--CORS-6.0-111827?style=flat-square&logo=flask&logoColor=white) | Modular Blueprint REST API (`auth`, `admin`, `staff`, `user`, `jobs`) |
+| **Authentication** | ![JWT](https://img.shields.io/badge/Flask--JWT--Extended-4.7-059669?style=flat-square&logo=jsonwebtokens&logoColor=white) | Stateless Bearer JWTs with role claims and Werkzeug password hashing |
+| **Database & ORM** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-3-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational schema (`User`, `Trek`, `Booking`) with cascading deletes |
+| **Caching & Queue** | ![Redis](https://img.shields.io/badge/Redis-8.0-DC382D?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-5.6-37814A?style=flat-square&logo=celery&logoColor=white) | 60s catalog caching, message broker, async workers, and Beat cron scheduler |
+| **Email Delivery** | ![SMTP](https://img.shields.io/badge/Python_smtplib-TLS-f59e0b?style=flat-square&logo=gmail&logoColor=white) | Automated plain-text reminders and styled HTML monthly digests |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Python** `3.8+`
@@ -194,7 +198,7 @@ Open **5 terminals** to run the full stack with live caching and scheduled jobs:
 | **4. Flask API** | `backend/` | `python app.py` *(auto-creates tables & seeds admin)* | `http://127.0.0.1:5001` |
 | **5. Vue Frontend** | `frontend/` | `npm run dev` | `http://localhost:5173` |
 
-### Default Admin Credentials
+### 🔑 Default Admin Credentials
 
 Automatically seeded on first startup of `backend/app.py`:
 
@@ -205,22 +209,22 @@ Automatically seeded on first startup of `backend/app.py`:
 > **Tip**: Provision Staff accounts from the **Admin Dashboard**, and self-register Trekker accounts at `/register`. Update SMTP credentials in `backend/tasks.py` before deploying email jobs to production.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="api-reference"></a>
-## API Reference
+## 🔌 API Reference
 
 <details open>
 <summary><strong>Click to expand / collapse all REST API Endpoints (Base prefix: <code>/api</code>)</strong></summary>
 
-### Authentication
+### 🔐 Authentication
 | Method | Endpoint | Access | Description |
 |---|---|---|---|
 | `POST` | `/api/register` | Public | Register a new Trekker account (`username`, `email`, `password`, `phone_number`). |
 | `POST` | `/api/login` | Public | Authenticate credentials and receive a JWT `access_token` with role claims. |
 
-### Administrator Operations
+### 🛡️ Administrator Operations
 | Method | Endpoint | Access | Description |
 |---|---|---|---|
 | `GET` | `/api/admin/stats` | Admin | System totals + top 5 popular treks & participation datasets for Chart.js. |
@@ -231,14 +235,14 @@ Automatically seeded on first startup of `backend/app.py`:
 | `PUT` | `/api/admin/users/<user_id>/status` | Admin | Activate or deactivate/blacklist a user (`{"is_active": true/false}`). |
 | `GET` | `/api/admin/bookings` | Admin | Audit global booking history ordered newest-first (`?search=`). |
 
-### Staff Operations
+### 🧭 Staff Operations
 | Method | Endpoint | Access | Description |
 |---|---|---|---|
 | `GET` | `/api/staff/treks` | Staff | Retrieve treks assigned to the logged-in staff member with active counts. |
 | `GET` | `/api/staff/treks/<trek_id>/participants` | Staff | List participant bookings and contact details for an assigned trek. |
 | `PUT` | `/api/staff/treks/<trek_id>` | Staff | Update `trek_available_slots` and `trek_status` (`Pending`/`Approved`/`Open`/`Closed`/`Started`/`Completed`). |
 
-### Trekker / User Operations
+### 🎒 Trekker / User Operations
 | Method | Endpoint | Access | Description |
 |---|---|---|---|
 | `GET` / `PUT` | `/api/user/profile` | Auth | View or update email, phone number, and password. |
@@ -247,7 +251,7 @@ Automatically seeded on first startup of `backend/app.py`:
 | `GET` | `/api/user/bookings` | Auth | Fetch the authenticated user's booking ledger. |
 | `PUT` | `/api/user/bookings/<booking_id>/cancel` | Auth | Cancel an active booking and reclaim the slot. |
 
-### Async Batch Jobs & Artifacts
+### ⚙️ Async Batch Jobs & Artifacts
 | Method | Endpoint | Access | Description |
 |---|---|---|---|
 | `POST` | `/api/jobs/export-bookings` | Auth | Queue Celery CSV export task; returns `202` with `task_id`. |
@@ -259,11 +263,11 @@ Automatically seeded on first startup of `backend/app.py`:
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Project Structure
+## 📂 Project Structure
 
 ```text
 Trekking-Management-Application-V2/
@@ -306,15 +310,15 @@ Trekking-Management-Application-V2/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author & License
+## 👤 Author & License
 
 <div align="center">
 
 Crafted by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)** · Distributed under the **MIT License**.
 
-<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:f59e0b&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
